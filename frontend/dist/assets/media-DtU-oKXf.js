@@ -1,0 +1,1 @@
+const a="http://localhost:5000/api/v1",i=a.replace(/\/api(?:\/v\d+)?\/?$/,"");function e(r){if(!r)return"";const t=String(r).trim().replace(/\\/g,"/");if(t.startsWith("http://")||t.startsWith("https://")||t.startsWith("data:")||t.startsWith("blob:"))return t;if(t.startsWith("//"))return`https:${t}`;const s=t.startsWith("/")?t:`/${t}`;return`${i}${s}`}export{e as r};
